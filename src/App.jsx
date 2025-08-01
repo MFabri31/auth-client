@@ -1,9 +1,9 @@
-import Nav from "./components/Nav";
+import { Router } from "./routes/Routes";
 
 function App() {
   return (
     <>
-      <Nav />
+      <Router/>
     </>
   );
 }
